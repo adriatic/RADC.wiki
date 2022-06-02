@@ -1,0 +1,1 @@
+This text is shared with the whole RWJS team to facilitate a healthy discussion about [tracing code](https://rw-community.org/app%20development/debugging/tracing-code) from the [RADC](https://community.redwoodjs.com/t/redwood-applications-development-cookbook/3280) website
